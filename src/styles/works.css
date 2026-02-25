@@ -1,0 +1,44 @@
+.worksh2{
+    font-size: 40px;
+}
+.works-section{
+    display: flex;
+    justify-content: space-around;
+    margin: 70px;
+}
+.ws-one{
+    max-width: 340px;
+}
+.ws-one p{
+    color: rgb(130, 130, 130);
+}
+.ws-one img{
+    border-radius: 15px;
+}
+.down-bannertext{
+    z-index: 2;
+    position: relative;
+    font-size: 35px;
+    color: rgb(238, 238, 238);
+    margin-top: -450px;
+    margin-left: 80px;
+    margin-bottom: 200px;
+    text-align: left;
+    max-width: 700px;
+}
+.down-bannertext p{
+    font-size: 20px;
+}
+
+.down-bannertext button{
+    background-color: rgb(21, 152, 28);
+    height: 40px;
+    width: 200px;
+    border-radius: 15px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border: 0;
+}
+.down-bannertext button:hover{
+    box-shadow: 2px 2px 2px 0px rgba(255, 255, 255, 0.541);
+}

@@ -1,0 +1,49 @@
+.footer-container{
+    display: flex;
+    margin-left: 140px;
+}
+.footer-sub{
+    max-width: 220px;
+    text-align: left;
+    color: rgba(42, 25, 25, 0.781);
+}
+.footer-sub p{
+    margin-top: -30px;
+}
+.footer-sub .img22{
+    margin-top: -40px;
+    margin-left: -8px;
+}
+
+.footer-sub2{
+    margin-left: 90px;
+    margin-top: 20px;
+    text-align: left;
+}
+.footer-sub2 a{
+    color: rgb(133, 133, 133);
+}
+.footer-sub4{
+    display: flex;
+    margin-top: 40px;
+    margin-left: 90px;
+}
+.sub4-text{
+    text-align: left;
+    margin-top: -17px;
+    max-width: 220px;
+}
+.sub4-text p{
+        color: rgb(133, 133, 133);
+}
+.sub4-text img{
+    margin-left: -25px;
+}
+.footer-down{
+    display: flex;
+    justify-content: space-around;
+}
+.downh4{
+    margin-top: -30px;
+    text-align: left;
+}
